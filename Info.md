@@ -1,0 +1,3 @@
+This programm are in general two independent things
+
+firstly the web project in react and the server which is a python http server... 
